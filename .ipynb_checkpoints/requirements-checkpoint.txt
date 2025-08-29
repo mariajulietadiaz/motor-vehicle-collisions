@@ -1,0 +1,23 @@
+# Linear algebra
+numpy
+
+# Data processing
+pandas
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Interactive maps
+folium
+geopandas
+geopy
+
+# Statistics and time series
+scipy
+statsmodels
+pmdarima
+
+# Utilities
+tqdm

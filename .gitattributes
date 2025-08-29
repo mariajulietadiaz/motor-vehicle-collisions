@@ -1,0 +1,4 @@
+*.csv filter=lfs diff=lfs merge=lfs -text
+C:/Users/diazj/Julieta/workspace/repo/motor_vehicle_collisions_repo/motor-vehicle-collision.ipynb filter=lfs diff=lfs merge=lfs -text
+C:/Users/diazj/Julieta/workspace/repo/motor_vehicle_collisions_repo/.ipynb_checkpoints/motor-vehicle-collision-checkpoint.ipynb filter=lfs diff=lfs merge=lfs -text
+C:/Users/diazj/Julieta/workspace/repo/motor_vehicle_collisions_repo/data/Motor_Vehicle_Collisions_Crashes.csv filter=lfs diff=lfs merge=lfs -text
